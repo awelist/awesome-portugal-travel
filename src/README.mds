@@ -12,58 +12,58 @@ toc = auto
   section "Official & Planning" {
     | Essential official government entry portals, tourism boards, Schengen visa info, and weather tracking.
     |
-    | - [Visit Portugal (Official Tourism Portal)](https://www.visitportugal.com/en) - Official national tourist board portal featuring destination highlights, regional maps, and travel itineraries.
-    | - [ePortugal / Portal Diplomático - Visas](https://vistos.mne.gov.pt/en/) - Official consular portal for checking Schengen visa entry requirements, temporary stay permits, and passport regulations.
-    | - [IPMA Weather (Portuguese Institute for Sea and Atmosphere)](https://www.ipma.pt/en/) - Official national meteorological service providing weather forecasts, marine warnings, and climate tracking.
+    | - [Visit Portugal (Official Tourism Portal)](https://www.visitportugal.com/en) — Official national tourist board portal featuring destination highlights, regional maps, and travel itineraries.
+    | - [ePortugal / Portal Diplomático - Visas](https://vistos.mne.gov.pt/en/) — Official consular portal for checking Schengen visa entry requirements, temporary stay permits, and passport regulations.
+    | - [IPMA Weather (Portuguese Institute for Sea and Atmosphere)](https://www.ipma.pt/en/) — Official national meteorological service providing weather forecasts, marine warnings, and climate tracking.
   }
 
   section "Transportation" {
     | Navigating national railway networks, intercity trains, historic trams, and domestic air travel.
     |
-    | - [CP (Comboios de Portugal)](https://www.cp.pt/) - National railway operator offering high-speed Alfa Pendular trains, Intercités, and regional lines across Portugal.
-    | - [Metropolitano de Lisboa](https://www.metrolisbon.pt/en/) - Official underground rapid transit network operating across Lisbon's metropolitan districts.
-    | - [STCP Porto Transit & Cable Cars](https://www.stcp.pt/) - Public transport and historic tram operator connecting Porto's riverfront, bridges, and hillside neighborhoods.
-    | - [TAP Air Portugal](https://www.tapairportugal.com/) - National flag carrier operating international long-haul flights and domestic connections to the Azores and Madeira.
+    | - [CP (Comboios de Portugal)](https://www.cp.pt/) — National railway operator offering high-speed Alfa Pendular trains, Intercités, and regional lines across Portugal.
+    | - [Metropolitano de Lisboa](https://www.metrolisbon.pt/en/) — Official underground rapid transit network operating across Lisbon's metropolitan districts.
+    | - [STCP Porto Transit & Cable Cars](https://www.stcp.pt/) — Public transport and historic tram operator connecting Porto's riverfront, bridges, and hillside neighborhoods.
+    | - [TAP Air Portugal](https://www.tapairportugal.com/) — National flag carrier operating international long-haul flights and domestic connections to the Azores and Madeira.
   }
 
   section "Destinations & Regions" {
     section "Lisbon & Lisboa Region" {
-      | - [Visit Lisboa (Official City Portal)](https://www.visitlisboa.com/) - Official municipal visitor guide for exploring historic quarters (Alfama, Baixa), iconic yellow trams, and Belém cultural sites.
-      | - [Sintra World Heritage Cultural Landscape](https://www.parquesdesintra.pt/en/) - Official visitor portal for managing entry to Pena Palace, Quinta da Regaleira, and Moorish castles.
+      | - [Visit Lisboa (Official City Portal)](https://www.visitlisboa.com/) — Official municipal visitor guide for exploring historic quarters (Alfama, Baixa), iconic yellow trams, and Belém cultural sites.
+      | - [Sintra World Heritage Cultural Landscape](https://www.parquesdesintra.pt/en/) — Official visitor portal for managing entry to Pena Palace, Quinta da Regaleira, and Moorish castles.
     }
 
     section "Porto & The North" {
-      | - [Porto Tourism (Porto.cidade.portugal)](https://www.visitportugal.com/en/destinacoes/porto-norte) - Official visitor guide for exploring the Douro River, historic port wine cellars in Vila Nova de Gaia, and architectural landmarks.
-      | - [Douro Valley Regional Guide](https://www.visitportugal.com/) - Official portal for wine estate tours, terraced vineyards, and scenic river cruises.
+      | - [Porto Tourism (Porto.cidade.portugal)](https://www.visitportugal.com/en/destinacoes/porto-norte) — Official visitor guide for exploring the Douro River, historic port wine cellars in Vila Nova de Gaia, and architectural landmarks.
+      | - [Douro Valley Regional Guide](https://www.visitportugal.com/) — Official portal for wine estate tours, terraced vineyards, and scenic river cruises.
     }
 
     section "Algarve & Southern Coast" {
-      | - [Algarve Tourism Board](https://www.visitalgarve.pt/) - Official regional portal for dramatic sea-carved cliffs, golden beaches (Praia da Marinha), and coastal hiking trails (Ponta da Piedade).
+      | - [Algarve Tourism Board](https://www.visitalgarve.pt/) — Official regional portal for dramatic sea-carved cliffs, golden beaches (Praia da Marinha), and coastal hiking trails (Ponta da Piedade).
     }
 
     section "Alentejo & Central Portugal" {
-      | - [Visit Alentejo](https://www.visitalentejo.pt/) - Official regional travel hub for exploring Évora's Roman temple, walled medieval towns (Marvão, Monsaraz), and rolling cork oak plains.
-      | - [Coimbra University & Historic City Guide](https://www.visitportugal.com/) - Visitor portal for exploring one of Europe's oldest universities and Joanina Library.
+      | - [Visit Alentejo](https://www.visitalentejo.pt/) — Official regional travel hub for exploring Évora's Roman temple, walled medieval towns (Marvão, Monsaraz), and rolling cork oak plains.
+      | - [Coimbra University & Historic City Guide](https://www.visitportugal.com/) — Visitor portal for exploring one of Europe's oldest universities and Joanina Library.
     }
 
     section "Autonomous Regions (Azores & Madeira)" {
-      | - [Visit Azores](https://www.visitazores.com/) - Official regional portal for volcanic crater lakes, thermal springs, and whale-watching expeditions across the mid-Atlantic archipelago.
-      | - [Visit Madeira](https://www.visitmadeira.com/) - Official tourism guide for Funchal, dramatic levada hiking paths, and laurel forests.
+      | - [Visit Azores](https://www.visitazores.com/) — Official regional portal for volcanic crater lakes, thermal springs, and whale-watching expeditions across the mid-Atlantic archipelago.
+      | - [Visit Madeira](https://www.visitmadeira.com/) — Official tourism guide for Funchal, dramatic levada hiking paths, and laurel forests.
     }
   }
 
   section "Digital Nomad & Remote Work" {
     | Resources for long-term travelers and remote professionals taking advantage of Portugal's Digital Nomad and D8 visa frameworks.
     |
-    | - [Portugal Digital Nomad Visa (AIMA / ePortugal)](https://aima.gov.pt/) - Official government immigration portal detailing residency permits, income requirements, and remote work visa applications.
-    | - [Second Home Lisboa](https://secondhome.io/) - Leading plant-filled coworking space and creative community hub located in Lisbon's Mercado da Ribeira.
+    | - [Portugal Digital Nomad Visa (AIMA / ePortugal)](https://aima.gov.pt/) — Official government immigration portal detailing residency permits, income requirements, and remote work visa applications.
+    | - [Second Home Lisboa](https://secondhome.io/) — Leading plant-filled coworking space and creative community hub located in Lisbon's Mercado da Ribeira.
   }
 
   section "Safety & Emergency Services" {
     | Practical advice on emergency contacts, medical assistance, and local safety rules.
     |
-    | - [112 European Emergency Number](https://www.prociv.gov.pt/) - Integrated single European emergency hotline for police (PSP/GNR), fire brigade, and medical ambulance assistance.
-    | - [Safe Communities Portugal](https://safecountries.org/) - Official crime prevention and civil protection resource offering safety guides for travelers and residents.
+    | - [112 European Emergency Number](https://www.prociv.gov.pt/) — Integrated single European emergency hotline for police (PSP/GNR), fire brigade, and medical ambulance assistance.
+    | - [Safe Communities Portugal](https://safecountries.org/) — Official crime prevention and civil protection resource offering safety guides for travelers and residents.
   }
 
   section "Related Awesome Lists" {
